@@ -2048,6 +2048,22 @@
       "isHls": false,
       "codec": "MP3",
       "bitrate": 128
+    },
+    {
+      "id": "il-kan-makan",
+      "name": "Makan مكان כאן ערבית",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_MAKAN.mp3",
+      "country": "Israel",
+      "countryCode": "IL",
+      "flag": "🇮🇱",
+      "tags": [
+        "arabic",
+        "news",
+        "public radio"
+      ],
+      "isHls": false,
+      "codec": "MP3",
+      "bitrate": 128
     }
   ]
 }
