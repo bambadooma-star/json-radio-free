@@ -1985,6 +1985,69 @@
         "rock"
       ],
       "isHls": true
+    },
+    {
+      "id": "7ded7fe1-a2b5-4de4-b906-a1a4bd1c3c99",
+      "name": "KAN Kol HaMusica כאן קול המוסיקה",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/KAN_KOL_HAMUSICA.mp3",
+      "country": "Israel",
+      "countryCode": "IL",
+      "flag": "🇮🇱",
+      "tags": [
+        "classical",
+        "public radio"
+      ],
+      "isHls": false,
+      "codec": "MP3",
+      "bitrate": 192
+    },
+    {
+      "id": "4bb9a454-1028-40c0-a302-4980377178bf",
+      "name": "Kan Tarbut כאן תרבות",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/KAN_TARBUT.mp3",
+      "country": "Israel",
+      "countryCode": "IL",
+      "flag": "🇮🇱",
+      "tags": [
+        "culture",
+        "talk",
+        "public radio"
+      ],
+      "isHls": false,
+      "codec": "MP3",
+      "bitrate": 128
+    },
+    {
+      "id": "il-kan-moreshet",
+      "name": "Kan Moreshet כאן מורשת",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/KAN_MORESHET.mp3",
+      "country": "Israel",
+      "countryCode": "IL",
+      "flag": "🇮🇱",
+      "tags": [
+        "heritage",
+        "talk",
+        "public radio"
+      ],
+      "isHls": false,
+      "codec": "MP3",
+      "bitrate": 128
+    },
+    {
+      "id": "il-kan-reka",
+      "name": "Kan Reka כאן רק״ע",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/KAN_REKA.mp3",
+      "country": "Israel",
+      "countryCode": "IL",
+      "flag": "🇮🇱",
+      "tags": [
+        "multilingual",
+        "news",
+        "public radio"
+      ],
+      "isHls": false,
+      "codec": "MP3",
+      "bitrate": 128
     }
   ]
 }
