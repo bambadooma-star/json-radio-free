@@ -1761,6 +1761,230 @@
         "POP_HITS",
         "FUN_ENERGY"
       ]
+    },
+    {
+      "id": "4add95c3-ddf9-49bc-9815-bb729d66c1f8",
+      "name": "KAN 88",
+      "streamUrl": "https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/radio/kan_88/live.livx/playlist.m3u8?renditions&dvr=7200000",
+      "countryCode": "IL",
+      "tags": [],
+      "isHls": true
+    },
+    {
+      "id": "962326cb-0601-11e8-ae97-52543be04c81",
+      "name": "Galei Zahal",
+      "streamUrl": "http://glzwizzlv.bynetcdn.com/glz_mp3",
+      "countryCode": "IL",
+      "tags": [],
+      "isHls": false
+    },
+    {
+      "id": "e8c19fc3-7409-4999-a9dd-b3d81cf934ed",
+      "name": "KAN Gimel כאן גימל",
+      "streamUrl": "https://27873.live.streamtheworld.com/KAN_GIMMEL.mp3",
+      "countryCode": "IL",
+      "tags": [],
+      "isHls": false
+    },
+    {
+      "id": "c2b724db-9ddb-41e2-b190-324014c55467",
+      "name": "Kan Bet",
+      "streamUrl": "https://28563.live.streamtheworld.com/KAN_BET.mp3",
+      "countryCode": "IL",
+      "tags": [
+        "news"
+      ],
+      "isHls": false
+    },
+    {
+      "id": "91935dcb-e4fb-49fc-81d9-8b8f8e2549d5",
+      "name": "Radio 103FM",
+      "streamUrl": "https://cdn.cybercdn.live/103FM/Live/icecast.audio",
+      "countryCode": "IL",
+      "tags": [],
+      "isHls": false
+    },
+    {
+      "id": "il-dizgraf-radio",
+      "name": "DizGraf Radio",
+      "streamUrl": "https://radio.dizgraf.com/listen/dizgraf_radio/radio.mp3",
+      "fallbackUrl": "https://radio.dizgraf.com/listen/dizgraf_radio/radio.mp3",
+      "countryCode": "IL",
+      "tags": [
+        "alternative",
+        "indie",
+        "synthpop"
+      ],
+      "isHls": false
+    },
+    {
+      "id": "il-radius-100fm",
+      "name": "רדיוס 100FM",
+      "streamUrl": "https://cdn.cybercdn.live/Radios_100FM/Audio/icecast.audio",
+      "fallbackUrl": "https://cdn.cybercdn.live/Radios_100FM/Audio/icecast.audio",
+      "countryCode": "IL",
+      "tags": [
+        "pop",
+        "hits",
+        "israeli"
+      ],
+      "isHls": false
+    },
+    {
+      "id": "us-nightride-fm",
+      "name": "Nightride FM",
+      "streamUrl": "https://stream.nightride.fm/nightride.mp3",
+      "fallbackUrl": "https://stream.nightride.fm/chillsynth.mp3",
+      "countryCode": "US",
+      "tags": [
+        "synthwave",
+        "electronic",
+        "chill"
+      ],
+      "isHls": false
+    },
+    {
+      "id": "il-kzradio",
+      "name": "הקצה (KZRadio)",
+      "streamUrl": "https://kzradio.mediacast.co.il/kzradio_live/kzradio/icecast.audio",
+      "fallbackUrl": "https://kzradio.mediacast.co.il/kzradio_live/kzradio/icecast.audio",
+      "countryCode": "IL",
+      "tags": [
+        "indie",
+        "alternative",
+        "rock"
+      ],
+      "isHls": false
+    },
+    {
+      "id": "us-977-todays-hits",
+      "name": ".977 Today's Hits",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/977_HITS.mp3",
+      "fallbackUrl": "https://19353.live.streamtheworld.com/977_HITS.mp3",
+      "countryCode": "US",
+      "tags": [
+        "pop",
+        "hits",
+        "top40"
+      ],
+      "isHls": false
+    },
+    {
+      "id": "il-glglz",
+      "name": "גלגלצ (Glglz)",
+      "streamUrl": "https://glzwizzlv.bynetcdn.com/glglz_mp3",
+      "fallbackUrl": "http://glzwizzlv.bynetcdn.com/glglz_mp3",
+      "countryCode": "IL",
+      "tags": [
+        "pop",
+        "hits",
+        "israeli"
+      ],
+      "isHls": false
+    },
+    {
+      "id": "gb-rinse-fm-uk",
+      "name": "Rinse FM UK",
+      "streamUrl": "https://admin.stream.rinse.fm/proxy/rinse_uk/stream",
+      "fallbackUrl": "https://admin.stream.rinse.fm/proxy/rinse_uk/stream",
+      "countryCode": "GB",
+      "tags": [
+        "dance",
+        "electronic",
+        "urban"
+      ],
+      "isHls": false
+    },
+    {
+      "id": "gb-radio-x-uk",
+      "name": "Radio X UK",
+      "streamUrl": "https://media-the.musicradio.com/RadioXUKMP3",
+      "fallbackUrl": "https://media-the.musicradio.com/RadioXUKMP3",
+      "countryCode": "GB",
+      "tags": [
+        "indie",
+        "alternative",
+        "rock"
+      ],
+      "isHls": false
+    },
+    {
+      "id": "gb-nts-radio-1",
+      "name": "NTS Radio 1",
+      "streamUrl": "https://stream-relay-geo.ntslive.net/stream",
+      "fallbackUrl": "https://stream-relay-geo.ntslive.net/stream",
+      "countryCode": "GB",
+      "tags": [
+        "electronic",
+        "indie",
+        "alternative"
+      ],
+      "isHls": false
+    },
+    {
+      "id": "il-radio-haifa-1075",
+      "name": "רדיו חיפה 107.5FM",
+      "streamUrl": "https://1075.livecdn.biz/radiohaifa",
+      "fallbackUrl": "https://1075.livecdn.biz/radiohaifa.mp3",
+      "countryCode": "IL",
+      "tags": [
+        "israeli",
+        "pop",
+        "hits"
+      ],
+      "isHls": false
+    },
+    {
+      "id": "il-eco99fm",
+      "name": "Eco99FM",
+      "streamUrl": "http://eco-live.mediacast.co.il/99fm_aac",
+      "fallbackUrl": "http://99.livecdn.biz/99fm",
+      "countryCode": "IL",
+      "tags": [
+        "pop",
+        "top40",
+        "hits"
+      ],
+      "isHls": false
+    },
+    {
+      "id": "gb-bbc-radio-1",
+      "name": "BBC Radio 1",
+      "streamUrl": "https://as-hls-ww-live.akamaized.net/pool_01505109/live/ww/bbc_radio_one/bbc_radio_one.isml/bbc_radio_one-audio=320000.norewind.m3u8",
+      "fallbackUrl": "http://as-hls-ww-live.akamaized.net/pool_01505109/live/ww/bbc_radio_one/bbc_radio_one.isml/bbc_radio_one-audio%3d96000.norewind.m3u8",
+      "countryCode": "GB",
+      "tags": [
+        "pop",
+        "top40",
+        "hits"
+      ],
+      "isHls": true
+    },
+    {
+      "id": "gb-bbc-radio-1-dance",
+      "name": "BBC Radio 1 Dance",
+      "streamUrl": "https://as-hls-ww-live.akamaized.net/pool_62063831/live/ww/bbc_radio_one_dance/bbc_radio_one_dance.isml/bbc_radio_one_dance-audio=320000.norewind.m3u8",
+      "fallbackUrl": "https://as-hls-ww-live.akamaized.net/pool_62063831/live/ww/bbc_radio_one_dance/bbc_radio_one_dance.isml/bbc_radio_one_dance-audio=320000.norewind.m3u8",
+      "countryCode": "GB",
+      "tags": [
+        "dance",
+        "electronic",
+        "hits"
+      ],
+      "isHls": true
+    },
+    {
+      "id": "gb-bbc-radio-6-music",
+      "name": "BBC Radio 6 Music",
+      "streamUrl": "https://as-hls-ww-live.akamaized.net/pool_81827798/live/ww/bbc_6music/bbc_6music.isml/bbc_6music-audio=320000.norewind.m3u8",
+      "fallbackUrl": "https://as-hls-ww-live.akamaized.net/pool_81827798/live/ww/bbc_6music/bbc_6music.isml/bbc_6music-audio=320000.norewind.m3u8",
+      "countryCode": "GB",
+      "tags": [
+        "indie",
+        "alternative",
+        "rock"
+      ],
+      "isHls": true
     }
   ]
 }
