@@ -1928,22 +1928,6 @@
         "rock"
       ],
       "isHls": true
-    },
-    {
-      "id": "il-kan-reka",
-      "name": "Kan Reka כאן רק״ע",
-      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/KAN_REKA.mp3",
-      "country": "Israel",
-      "countryCode": "IL",
-      "flag": "🇮🇱",
-      "tags": [
-        "multilingual",
-        "news",
-        "public radio"
-      ],
-      "isHls": false,
-      "codec": "MP3",
-      "bitrate": 128
     }
   ]
 }
