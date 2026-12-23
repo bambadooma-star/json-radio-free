@@ -1779,42 +1779,11 @@
       "isHls": false
     },
     {
-      "id": "e8c19fc3-7409-4999-a9dd-b3d81cf934ed",
-      "name": "KAN Gimel כאן גימל",
-      "streamUrl": "https://27873.live.streamtheworld.com/KAN_GIMMEL.mp3",
-      "countryCode": "IL",
-      "tags": [],
-      "isHls": false
-    },
-    {
-      "id": "c2b724db-9ddb-41e2-b190-324014c55467",
-      "name": "Kan Bet",
-      "streamUrl": "https://28563.live.streamtheworld.com/KAN_BET.mp3",
-      "countryCode": "IL",
-      "tags": [
-        "news"
-      ],
-      "isHls": false
-    },
-    {
       "id": "91935dcb-e4fb-49fc-81d9-8b8f8e2549d5",
       "name": "Radio 103FM",
       "streamUrl": "https://cdn.cybercdn.live/103FM/Live/icecast.audio",
       "countryCode": "IL",
       "tags": [],
-      "isHls": false
-    },
-    {
-      "id": "il-dizgraf-radio",
-      "name": "DizGraf Radio",
-      "streamUrl": "https://radio.dizgraf.com/listen/dizgraf_radio/radio.mp3",
-      "fallbackUrl": "https://radio.dizgraf.com/listen/dizgraf_radio/radio.mp3",
-      "countryCode": "IL",
-      "tags": [
-        "alternative",
-        "indie",
-        "synthpop"
-      ],
       "isHls": false
     },
     {
@@ -1840,19 +1809,6 @@
         "synthwave",
         "electronic",
         "chill"
-      ],
-      "isHls": false
-    },
-    {
-      "id": "il-kzradio",
-      "name": "הקצה (KZRadio)",
-      "streamUrl": "https://kzradio.mediacast.co.il/kzradio_live/kzradio/icecast.audio",
-      "fallbackUrl": "https://kzradio.mediacast.co.il/kzradio_live/kzradio/icecast.audio",
-      "countryCode": "IL",
-      "tags": [
-        "indie",
-        "alternative",
-        "rock"
       ],
       "isHls": false
     },
@@ -1922,19 +1878,6 @@
       "isHls": false
     },
     {
-      "id": "il-radio-haifa-1075",
-      "name": "רדיו חיפה 107.5FM",
-      "streamUrl": "https://1075.livecdn.biz/radiohaifa",
-      "fallbackUrl": "https://1075.livecdn.biz/radiohaifa.mp3",
-      "countryCode": "IL",
-      "tags": [
-        "israeli",
-        "pop",
-        "hits"
-      ],
-      "isHls": false
-    },
-    {
       "id": "il-eco99fm",
       "name": "Eco99FM",
       "streamUrl": "http://eco-live.mediacast.co.il/99fm_aac",
@@ -1987,53 +1930,6 @@
       "isHls": true
     },
     {
-      "id": "7ded7fe1-a2b5-4de4-b906-a1a4bd1c3c99",
-      "name": "KAN Kol HaMusica כאן קול המוסיקה",
-      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/KAN_KOL_HAMUSICA.mp3",
-      "country": "Israel",
-      "countryCode": "IL",
-      "flag": "🇮🇱",
-      "tags": [
-        "classical",
-        "public radio"
-      ],
-      "isHls": false,
-      "codec": "MP3",
-      "bitrate": 192
-    },
-    {
-      "id": "4bb9a454-1028-40c0-a302-4980377178bf",
-      "name": "Kan Tarbut כאן תרבות",
-      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/KAN_TARBUT.mp3",
-      "country": "Israel",
-      "countryCode": "IL",
-      "flag": "🇮🇱",
-      "tags": [
-        "culture",
-        "talk",
-        "public radio"
-      ],
-      "isHls": false,
-      "codec": "MP3",
-      "bitrate": 128
-    },
-    {
-      "id": "il-kan-moreshet",
-      "name": "Kan Moreshet כאן מורשת",
-      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/KAN_MORESHET.mp3",
-      "country": "Israel",
-      "countryCode": "IL",
-      "flag": "🇮🇱",
-      "tags": [
-        "heritage",
-        "talk",
-        "public radio"
-      ],
-      "isHls": false,
-      "codec": "MP3",
-      "bitrate": 128
-    },
-    {
       "id": "il-kan-reka",
       "name": "Kan Reka כאן רק״ע",
       "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/KAN_REKA.mp3",
@@ -2042,22 +1938,6 @@
       "flag": "🇮🇱",
       "tags": [
         "multilingual",
-        "news",
-        "public radio"
-      ],
-      "isHls": false,
-      "codec": "MP3",
-      "bitrate": 128
-    },
-    {
-      "id": "il-kan-makan",
-      "name": "Makan مكان כאן ערבית",
-      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_MAKAN.mp3",
-      "country": "Israel",
-      "countryCode": "IL",
-      "flag": "🇮🇱",
-      "tags": [
-        "arabic",
         "news",
         "public radio"
       ],
